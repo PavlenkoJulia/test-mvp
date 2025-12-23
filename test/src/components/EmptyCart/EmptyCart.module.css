@@ -1,0 +1,9 @@
+.emptyCart {
+  text-align: center;
+  padding: 40px 20px;
+  color: #7f8c8d;
+}
+
+.emptyCart p {
+  margin-bottom: 10px;
+}

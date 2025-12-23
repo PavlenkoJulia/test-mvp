@@ -1,0 +1,85 @@
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #ecf0f1;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.info {
+  display: flex;
+  align-items: center;
+}
+
+.name {
+  display: block;
+  font-weight: 500;
+  color: #2c3e50;
+  margin-right: 6px;
+}
+
+.quantity {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.price {
+  font-weight: bold;
+  color: #27ae60;
+  min-width: 80px;
+  text-align: right;
+}
+
+.buttons {
+  display: flex;
+}
+
+.removeButton {
+  width: 32px;
+  height: 32px;
+  padding: 5px;
+  padding-top: 3px;
+  border-radius: 50%;
+  border: none;
+  background: #f8f9fa;
+  color: #7f8c8d;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.removeButton:hover {
+  background: #e74c3c;
+  color: white;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 767px) {
+  .controls {
+    gap: 8px;
+  }
+}

@@ -1,0 +1,27 @@
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 26px;
+}
+
+.title {
+    color: #041839;
+}
+
+.subtitle {
+    color: #364661;
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 26px;
+        line-height: 32px;
+    }
+    
+    .subtitle {
+        font-size: 12px;
+        line-height: 18px;
+    }
+}

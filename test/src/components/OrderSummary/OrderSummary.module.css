@@ -1,0 +1,75 @@
+.summary {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  font-size: 1.5rem;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #3498db;
+}
+
+.servicesList {
+  margin-bottom: 15px;
+}
+
+.totalSection {
+  border-top: 2px solid #ecf0f1;
+  padding-top: 15px;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.totalPrice {
+  font-size: 1.5rem;
+  color: #27ae60;
+}
+
+.checkoutButton {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 16px 32px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  width: 100%;
+}
+
+.checkoutButton:hover {
+  background: #219955;
+}
+
+.checkoutButton:active {
+  transform: scale(0.98);
+}
+
+@media (min-width: 768px) {
+  .summary {
+    position: sticky;
+    top: 20px;
+    height: fit-content;
+    min-width: 280px;
+    max-width: 350px;
+    flex: 0 0 auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .checkoutButton {
+    padding: 14px 20px;
+  }
+}
